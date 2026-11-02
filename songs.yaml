@@ -17,6 +17,7 @@
 # (updater.py 의 format_count 참고). 정확한 원본 조회수로 저장하려면
 # 환경변수 ROUND_TO_MAN=0 으로 실행하세요.
 #
+# 2026-11-02: fadeaway 다시 추가 (13곡 → 14곡). 9/30 에 뺐던 곡.
 # 2026-10-30: g0nny (거니) - 가버린 날들 추가 (12곡 → 13곡). 당일 18시 발매.
 # 2026-10-30: 닐로(Nilo), 전상근 - 친구라는 건 추가 (11곡 → 12곡)
 # 2026-10-26: max_ratio 전부 제거 (사다사잊·아홉·안갯길·dosii 4곡).
@@ -64,6 +65,13 @@ songs:
     query: "다비치 이사랑"
     artist: ["다비치", "Davichi"]
     title: "이 사랑"
+
+  # 2026-11-02: 9/30 에 뺐다가 다시 넣음. 블록은 커밋 69aede0 이력에서 그대로 복원.
+  - worksheet: "fadeaway"
+    video_id: "I6StVU3kABM"
+    query: "fadeaway BOYNEXTDOOR"
+    artist: ["BOYNEXTDOOR", "보이넥스트도어"]
+    title: "Fadeaway"
 
   - worksheet: "보넥도-이렇게"
     video_id: "NeFNFHF1Fzc"

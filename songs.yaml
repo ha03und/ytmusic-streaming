@@ -17,6 +17,7 @@
 # (updater.py 의 format_count 참고). 정확한 원본 조회수로 저장하려면
 # 환경변수 ROUND_TO_MAN=0 으로 실행하세요.
 #
+# 2026-11-26: 보라미유 - Love Me Love Me 추가 (15곡 → 16곡).
 # 2026-11-11: 지바노프 - 샴푸의 요정 추가 (14곡 → 15곡).
 # 2026-11-02: fadeaway 다시 추가 (13곡 → 14곡). 9/30 에 뺐던 곡.
 # 2026-10-30: g0nny (거니) - 가버린 날들 추가 (12곡 → 13곡). 당일 18시 발매.
@@ -161,4 +162,15 @@ songs:
     query: "jeebanoff 샴푸의 요정"
     artist: ["jeebanoff", "지바노프"]
     title: "샴푸의 요정"
+    max_ratio: 999
+
+  # 2026-11-26 추가: 가이섬 곡번호 604056540. 11/24 발매.
+  # 발매 이틀 만에 7.1만회라 검색 [노래] 탭에 바로 떴다 (앨범 경로 거칠 필요 없음).
+  # 앨범명은 'Love Me Love Me - afterglow seoul'.
+  # max_ratio: 신곡이라 하루에 몇 배씩 뛴다. 증가세가 안정되면 반드시 지울 것.
+  - worksheet: "보라미유 - Love Me Love Me"
+    video_id: "GhciMYi0eoE"
+    query: "보라미유 Love Me Love Me"
+    artist: ["보라미유", "BOLAMIYU"]
+    title: "Love Me Love Me"
     max_ratio: 999

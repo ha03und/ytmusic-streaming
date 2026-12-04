@@ -42,8 +42,11 @@ songs:
   # 브라우저 주소창의 Ep6o9_n0taU 로 바꿔봤더니 검색 결과에 그 id 가 아예 없어서
   # 제목으로만 맞추는 상태가 됐다(로그의 [주의]). 검색 API 가 돌려주는 id 기준으로
   # 적어야 한다 — 주소창 id 와 다를 수 있다.
+  # 2026-12-04: 이번엔 반대로 검색 결과에 7DnwSeOsejE 가 없고 Ep6o9_n0taU 가 잡혀서(12/3 로그 [주의],
+  # 3836만회 — 유튜브 뮤직 표시값과 일치 확인) Ep6o9_n0taU 로 교체.
+  # 다시 [주의] 가 뜨면 7DnwSeOsejE 로 되돌려볼 것.
   - worksheet: "파테코 - Rainy day"
-    video_id: "7DnwSeOsejE"
+    video_id: "Ep6o9_n0taU"
     query: "Rainy day 파테코"
     artist: ["PATEKO", "파테코"]
     title: "Rainy day (feat. ASH ISLAND, Skinny Brown)"

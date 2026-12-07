@@ -39,12 +39,14 @@ songs:
     artist: "경서"
     title: "슈퍼스타"
 
-  # 2026-08-14: video_id 는 7DnwSeOsejE 가 맞다.
-  # 브라우저 주소창의 Ep6o9_n0taU 로 바꿔봤더니 검색 결과에 그 id 가 아예 없어서
-  # 제목으로만 맞추는 상태가 됐다(로그의 [주의]). 검색 API 가 돌려주는 id 기준으로
-  # 적어야 한다 — 주소창 id 와 다를 수 있다.
+  # 2026-12-07: Ep6o9_n0taU 로 변경. 유튜브 쪽에서 대표 id 가 바뀌었다.
+  #   이날 로그에 "설정된 videoId(7DnwSeOsejE)가 검색에 없어 제목으로 맞춤" [주의] 가 떴고,
+  #   [노래] 필터로 직접 확인하니 Ep6o9_n0taU = PATEKO 'Rainy day (feat. ASH ISLAND,
+  #   Skinny Brown)' 3870만회 로, 그날 기입된 38,700,000 과 정확히 일치했다.
+  # 2026-08-14: (옛 기록) 그때는 반대로 7DnwSeOsejE 가 맞고 Ep6o9_n0taU 가 검색에
+  #   안 떴다. 즉 유튜브의 대표 id 는 바뀔 수 있다. [주의] 로그가 뜨면 다시 확인할 것.
   - worksheet: "파테코 - Rainy day"
-    video_id: "7DnwSeOsejE"
+    video_id: "Ep6o9_n0taU"
     query: "Rainy day 파테코"
     artist: ["PATEKO", "파테코"]
     title: "Rainy day (feat. ASH ISLAND, Skinny Brown)"

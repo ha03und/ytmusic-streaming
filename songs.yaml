@@ -17,6 +17,7 @@
 # (updater.py 의 format_count 참고). 정확한 원본 조회수로 저장하려면
 # 환경변수 ROUND_TO_MAN=0 으로 실행하세요.
 #
+# 2026-12-07: 이파란 - 예감 추가 (16곡 → 17곡). 12/6 발매.
 # 2026-11-26: 보라미유 - Love Me Love Me 추가 (15곡 → 16곡).
 # 2026-11-11: 지바노프 - 샴푸의 요정 추가 (14곡 → 15곡).
 # 2026-11-02: fadeaway 다시 추가 (13곡 → 14곡). 9/30 에 뺐던 곡.
@@ -42,11 +43,8 @@ songs:
   # 브라우저 주소창의 Ep6o9_n0taU 로 바꿔봤더니 검색 결과에 그 id 가 아예 없어서
   # 제목으로만 맞추는 상태가 됐다(로그의 [주의]). 검색 API 가 돌려주는 id 기준으로
   # 적어야 한다 — 주소창 id 와 다를 수 있다.
-  # 2026-12-04: 이번엔 반대로 검색 결과에 7DnwSeOsejE 가 없고 Ep6o9_n0taU 가 잡혀서(12/3 로그 [주의],
-  # 3836만회 — 유튜브 뮤직 표시값과 일치 확인) Ep6o9_n0taU 로 교체.
-  # 다시 [주의] 가 뜨면 7DnwSeOsejE 로 되돌려볼 것.
   - worksheet: "파테코 - Rainy day"
-    video_id: "Ep6o9_n0taU"
+    video_id: "7DnwSeOsejE"
     query: "Rainy day 파테코"
     artist: ["PATEKO", "파테코"]
     title: "Rainy day (feat. ASH ISLAND, Skinny Brown)"
@@ -176,4 +174,16 @@ songs:
     query: "보라미유 Love Me Love Me"
     artist: ["보라미유", "BOLAMIYU"]
     title: "Love Me Love Me"
+    max_ratio: 999
+
+  # 2026-12-07 추가: 12/6 발매. 앨범명은 '예감 (뽀대작렬 X 이파란)'.
+  # ⚠ 동명이곡 많음: CK Project '예감' efCGLH7Nx-s(3만), 김선민 '예감 (feat. 김선민)'
+  #   6nLeQ1aaG5I(2.9만), 이병원 jTPojSARGzc, 홍서범 2VxLOIfebx8.
+  #   (Inst.) 버전 UtOjSSXzzrs 도 따로 있다. video_id 없으면 엉뚱한 게 들어간다.
+  # max_ratio: 신곡이라 하루에 몇 배씩 뛴다. 증가세가 안정되면 반드시 지울 것.
+  - worksheet: "이파란 - 예감"
+    video_id: "KTp0n08Gy8Q"
+    query: "이파란 예감"
+    artist: "이파란"
+    title: "예감"
     max_ratio: 999

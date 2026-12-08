@@ -399,6 +399,8 @@ def format_count(views: int) -> int:
         return v
     if v >= 100_000_000:
         return (v // 10_000_000) * 10_000_000
+    if v < 100_000:  # 10만 미만은 '5.8만'처럼 천 단위까지 표시됨
+        return (v // 1_000) * 1_000
     return (v // 10_000) * 10_000
 
 
